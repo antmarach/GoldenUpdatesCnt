@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <asmv1:assembly xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" manifestVersion="1.0" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns="urn:schemas-microsoft-com:asm.v2" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:co.v1="urn:schemas-microsoft-com:clickonce.v1" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:co.v2="urn:schemas-microsoft-com:clickonce.v2">
-  <asmv1:assemblyIdentity name="GoldenHospital.exe" version="1.0.0.12" publicKeyToken="8add5addc72dedf4" language="neutral" processorArchitecture="msil" type="win32" />
+  <asmv1:assemblyIdentity name="GoldenHospital.exe" version="1.0.0.13" publicKeyToken="8add5addc72dedf4" language="neutral" processorArchitecture="msil" type="win32" />
   <description asmv2:iconFile="hos.ico" xmlns="urn:schemas-microsoft-com:asm.v1" />
   <application />
   <entryPoint>
@@ -134,19 +134,19 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>UdAK6HjKub2l71oKW06kTJ7UEBNfPhy9A5sN3I2vxDw=</dsig:DigestValue>
+        <dsig:DigestValue>aQClgoqdLFI4nziCmyfgXsMqWcQLGeOY6nqSHSUJqBo=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="GoldenAppointmentDetailes.exe" size="357376">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="GoldenAppointmentDetailes.exe" size="359424">
       <assemblyIdentity name="GoldenAppointmentDetailes" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>PiYa+0jgtMzV6O5sn9js4RqLXp+tBaIKtDUwffXwNXQ=</dsig:DigestValue>
+        <dsig:DigestValue>LtF4jIbyrlz31zAmxfx5TmieUBMHPDrvhwOifvXKcEE=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -170,7 +170,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>TPRxR4xeBSrd3J3jNZpEZ0MvddY7NTee/jMyBtCNvmI=</dsig:DigestValue>
+        <dsig:DigestValue>UDaOQMyxoan6ImfeEOJMiZ0og0AaAp48ziNeivTE1Dw=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -182,7 +182,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>JptkNAzGg6BB1yp1kDaCsbRwgbz+bUFuKn89O0PaC4o=</dsig:DigestValue>
+        <dsig:DigestValue>PxNiHArXf1BovY/0/5RDEdcR/b37eEVTGGYq+jT+rbU=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -194,7 +194,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>FJidajRC4PLyjPQXPD0YdP4sNJB2gxRHlW3vJ1hffmo=</dsig:DigestValue>
+        <dsig:DigestValue>Pc2hQ0rweVcCsn5eoSunG+X20FHMNdFEDG/EPI4DufM=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -206,7 +206,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>xyMx7R9AxBrRlquGlOZMhX93MC4oldTn5/BF2Lm7DGQ=</dsig:DigestValue>
+        <dsig:DigestValue>GKsQyfoZB1TZbwQfT0IHoJqGEsu7Fveb91s3TkoBKlI=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -218,7 +218,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>Jm+r3hPg991/jHn1Yve/Il5xm6uCkpiAHp++l3LsMPQ=</dsig:DigestValue>
+        <dsig:DigestValue>UkIosKHlDdDVsCLPDw9d7VbPA2L0HpOU/I+Ifzv8l2c=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -230,7 +230,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>UTjNvtVl7t9bNEGYwsVoT6dZHSyVK8nRiF3NNJr0XdM=</dsig:DigestValue>
+        <dsig:DigestValue>G18GC8LuXSz5JfYPxK/EsbyhtBLagTOIKwX5zMJKR8k=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -242,7 +242,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>kf2kPSWJv9deUSsYA3p8ZVvM29fRnTSzP9PIhf6pwvE=</dsig:DigestValue>
+        <dsig:DigestValue>cGgJl44q8cPRL/jgV2J+OiJOCbXPBlLQ9xCK9RsbU4s=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -266,7 +266,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>iul11TZCjXS9+30FFV9rbX/gB4UJglvZieKS0CmB0pM=</dsig:DigestValue>
+        <dsig:DigestValue>p25LEc3O4KUN/ZW3WgwaZhlOd3//yOFrwo+D+z2k5BM=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -278,7 +278,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>iZp0e8h0cGiLlOtmRE/3DT/uRIhQmdm3ZmAxSCYvWqs=</dsig:DigestValue>
+        <dsig:DigestValue>PpT0zphSnZtb9JJSTxobjvaWR/Xqu1dwcncitOxvCv0=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -290,7 +290,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>d46S0iTgaIOlrw2WDCjb17LL7zCQ8P+ugZq2yal8JFY=</dsig:DigestValue>
+        <dsig:DigestValue>ZsfQjZt0zS0/j1zYQplItvqLRE4psEHkOrwwNNiX6Vo=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -302,19 +302,19 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>nu3Z8kAz7MOupaoL5CN9S5rrSDTFsFV3ZquegXJBbJ8=</dsig:DigestValue>
+        <dsig:DigestValue>YCYFSME+WRgTLvxzYrZr7ibZp0f3pV77RXQSfvsFAW4=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="GoldenHospital.exe" size="813952">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="GoldenHospital.exe" size="814464">
       <assemblyIdentity name="GoldenHospital" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>je+r/onxvlO48p0Gj/w6wkg9fGXFnuC4t3xRIzjJdg8=</dsig:DigestValue>
+        <dsig:DigestValue>DYNOP5YhByleRmTQPzIkmgJmsgDRXG2A7YRReKqrVsA=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -355,14 +355,14 @@
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="GoldenModel.dll" size="16462336">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="GoldenModel.dll" size="16774144">
       <assemblyIdentity name="GoldenModel" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>uJ/SuvJ0NTa2zliAEq3gA/a2bRs0LHEDYhW6eG/+eQA=</dsig:DigestValue>
+        <dsig:DigestValue>cgHg+Wwt0MGl+C3dT5sGgRx06dpRzdldYjZr5BpljZU=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -374,7 +374,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>bAlhCKS6A91re3tq+bnM5xjDTGiqts0hGUd185sJvXk=</dsig:DigestValue>
+        <dsig:DigestValue>Nn1L5c2gMlmPnxBJBBpiCRz9+jwUCK23vduDog7rn04=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -410,7 +410,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>UmLR71+aUcAum6Xm/wLpuTTPtbLRtnrLZrSYR9TuzKo=</dsig:DigestValue>
+        <dsig:DigestValue>M8W3VQgh+DtkgpGaQDGFotsON5qrlw0N40oarwTduyM=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -422,7 +422,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>UgsXM5k6Tkkxe9gNhJ2JqvZLRQccdb49ffY+B4/MyIk=</dsig:DigestValue>
+        <dsig:DigestValue>G0FMW6hUJU8TRdOoz93+lZ/XqwBnW4miez5Z4OfeSMo=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -434,7 +434,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>irjDOBKd9mPz8YPCbOmmLFHkQmQEL2O4wHqtb0PFxY4=</dsig:DigestValue>
+        <dsig:DigestValue>2BzLRLHZ4Cx0PxhwxWbEP08zV45+MPldBKkPtxiCYUs=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -446,7 +446,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>tJhhNVLVErL0+DdESDiQGDxUDh3/ySXNjaNGgbrgGSQ=</dsig:DigestValue>
+        <dsig:DigestValue>3or3AiUZWY/ZQJJvdc0pyBS6lutMymRmDoEYfAHNpcw=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -458,7 +458,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>R68W0njvaz+6l5TV5UvSR6x/N1tfbVvKo7GKS6tPHe4=</dsig:DigestValue>
+        <dsig:DigestValue>VfrhH9klsnugRT90Sq4b+QbP+mkXv7CUIfwCjimgbzo=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -482,19 +482,19 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>mpOX+C4sgNi5JJLn/37kORwB/Kklp1R/XScA/ubRwrA=</dsig:DigestValue>
+        <dsig:DigestValue>WM4zZMai5S4GikyXbH/PAYoJpIOig4+cJN48WMfqWqw=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="GoldenShare.exe" size="19224576">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="GoldenShare.exe" size="19751936">
       <assemblyIdentity name="GoldenShare" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>wOq8mRNTi7eRYLZL0Z92OY1vXC/lCKKqvE4tGNwBVcQ=</dsig:DigestValue>
+        <dsig:DigestValue>gAD/2gHyjjq5zypcvT3yV9CuG43BYJ26x2sT3bNrwL4=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -506,7 +506,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>/TOqcf4xRxfEAvk4Qil32p8KmDUgdixZDnawub/hLis=</dsig:DigestValue>
+        <dsig:DigestValue>O7p6Ve8H8w/8rqv/Mq/YDXI6Efvh1tntlHbI+kjgicA=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -518,7 +518,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>csHhMx8KaPLj9HVa3vE7cbbTjaB86LqvEzp6IJgqU98=</dsig:DigestValue>
+        <dsig:DigestValue>gKyTPs4IsN8ubivS6GskIlvaDUYAg4CZDGR8s1jGBv4=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -530,7 +530,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>X7uGtRo0E4F3FbgH7NRBw9HmA0RJP0BLZd6Zu959FI4=</dsig:DigestValue>
+        <dsig:DigestValue>n1pTDrOhH3hSKS0OuMNVnJkUk3M0+cs36QfslgriCi8=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -554,7 +554,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>VU5Lt3p3Vz/KocpXB0sgffjyBeX53dt73+31YPrxwnw=</dsig:DigestValue>
+        <dsig:DigestValue>O5vJfJdKQdSrCA7Dn8bMUR2crUsqKPLTyp9s8iftSr8=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -818,7 +818,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>3LFcuZ8TYfzkTiJQxhMkiKIQW4u5/ie8LgIMKR5qwas=</dsig:DigestValue>
+        <dsig:DigestValue>xsbFFF8oHutTd1NgrKZEO5e1HFzkhFx169yNIFJ01Mo=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -929,4 +929,4 @@
       <!--<supportedOS Id="{8e0f7a12-bfb3-4fe8-b9a5-48fd50a15a9a}" />-->
     </application>
   </compatibility>
-<publisherIdentity name="CN=ANTOLAPTOP\Lenovo" issuerKeyHash="19a965d95dd6e7fbf39acfbbe24f697b608eddf5" /><Signature Id="StrongNameSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>AqpoP4VPApYMNIVODbIOxbKBUMln596PsNWFXfFGIJA=</DigestValue></Reference></SignedInfo><SignatureValue>wDrtmY3VvljmMuMPXT9aFo4+DFldu+XBmMkVxFAN3Q6QWe1AUCfS8SK0Psle+7fB87X+hq4akd+/B2l/KaANI8IXsKscjMBW1BHXDOToZ5pomjTY4xdNP9TkCzovhs1z6v1PYGqemG23bdTwB7gB703w17eNfvghyojMUbpWotXhnEkOKUe/6yz2g3Uoyaz2fA7wvdVwlJlhV9+HjpIHqStYXSivreZKGwfhvJv1LxoiH1JxdwQFrXnjtsZ70eQ+kdMhLOeQPLy3Wi+qyBWKJn35wKIx5yJT8YYf8X9bn4mojQrgmgNsSiSyKHBiEuZljORl1Eyyr3JvQHzlH3IUSQ==</SignatureValue><KeyInfo Id="StrongNameKeyInfo"><KeyValue><RSAKeyValue><Modulus>yym/LEn72R4YtpOWUo8RyMhcseHsDQb9pXx+gcVoK+AjUIGnxHo3GgYcidXQIvTd+DdGwZIaJnLiGcusCOglyeKr83F67Qx/nGBqnoKk1mxGFlmmoqlejQHMtaA6QjqLy2hV66TwN8jCYpUQ43kyNR0e2zb50jYcQFeI9rQ7EofmjQ2aZauywfidP4KIXinCDJSSXHm62zKJ8vAcdCgP9BhsEO5ci15zYxY6dCisnnxC9ITXBWIKV/6ZTBCPnjmDKRd8FBKwEmbMSfl7zE80Qp123vUGIL/Mynj+I5nExqMJlbCD0clWsfxBmR0RvWimjmQJqVfEWmCRQcG44AW6UQ==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><msrel:RelData xmlns:msrel="http://schemas.microsoft.com/windows/rel/2005/reldata"><r:license xmlns:r="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:as="http://schemas.microsoft.com/windows/pki/2005/Authenticode"><r:grant><as:ManifestInformation Hash="902046f15d85d5b08fdee767c95081b2c50eb20d4e85340c96024f853f68aa02" Description="" Url=""><as:assemblyIdentity name="GoldenHospital.exe" version="1.0.0.12" publicKeyToken="8add5addc72dedf4" language="neutral" processorArchitecture="msil" type="win32" /></as:ManifestInformation><as:SignedBy /><as:AuthenticodePublisher><as:X509SubjectName>CN=ANTOLAPTOP\Lenovo</as:X509SubjectName></as:AuthenticodePublisher></r:grant><r:issuer><Signature Id="AuthenticodeSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>eBicgaVzZq4UdTgwvUkb516AUBHdVwpnV670navhiis=</DigestValue></Reference></SignedInfo><SignatureValue>fzBKhW+QrOoNXS5o5YluvfPoZXafdoAEd0yyOjDUC7XDMmh6n9UKV0Vji83Y9bApNHLnHtbydJBlqYg7Gvj++o4rQ74y2orpqT+Mx58/8rHJPWaqzVy5nE3ZsDNrjdfBZJTklXUrabthyShMaTrpsbX4wMpx5MSkLdWTSM9s/9kR7xKBL4KxQEbrWYN+3oy68jORAKHQ0McEU7MZGX1zeghMtlWsb5Z2d5bGl1A3ZvR4CPUcd2/xBmPT0rDVE7QRCq21Frw8tjhsdddM99vfOfU8mmA6JSc55a9H7OpR2xYSbB/qLGKgh0R1QykHtKcoztV4Rs1JfGA81vVZjROSaQ==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>yym/LEn72R4YtpOWUo8RyMhcseHsDQb9pXx+gcVoK+AjUIGnxHo3GgYcidXQIvTd+DdGwZIaJnLiGcusCOglyeKr83F67Qx/nGBqnoKk1mxGFlmmoqlejQHMtaA6QjqLy2hV66TwN8jCYpUQ43kyNR0e2zb50jYcQFeI9rQ7EofmjQ2aZauywfidP4KIXinCDJSSXHm62zKJ8vAcdCgP9BhsEO5ci15zYxY6dCisnnxC9ITXBWIKV/6ZTBCPnjmDKRd8FBKwEmbMSfl7zE80Qp123vUGIL/Mynj+I5nExqMJlbCD0clWsfxBmR0RvWimjmQJqVfEWmCRQcG44AW6UQ==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIDCDCCAfCgAwIBAgIQRwjz70IJsY1Dfjq3jIxC6DANBgkqhkiG9w0BAQsFADAcMRowGAYDVQQDDBFBTlRPTEFQVE9QXExlbm92bzAeFw0yNjEwMTcxMDEyMTFaFw0zMTEwMTcxMDIyMTFaMBwxGjAYBgNVBAMMEUFOVE9MQVBUT1BcTGVub3ZvMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAyym/LEn72R4YtpOWUo8RyMhcseHsDQb9pXx+gcVoK+AjUIGnxHo3GgYcidXQIvTd+DdGwZIaJnLiGcusCOglyeKr83F67Qx/nGBqnoKk1mxGFlmmoqlejQHMtaA6QjqLy2hV66TwN8jCYpUQ43kyNR0e2zb50jYcQFeI9rQ7EofmjQ2aZauywfidP4KIXinCDJSSXHm62zKJ8vAcdCgP9BhsEO5ci15zYxY6dCisnnxC9ITXBWIKV/6ZTBCPnjmDKRd8FBKwEmbMSfl7zE80Qp123vUGIL/Mynj+I5nExqMJlbCD0clWsfxBmR0RvWimjmQJqVfEWmCRQcG44AW6UQIDAQABo0YwRDAOBgNVHQ8BAf8EBAMCB4AwEwYDVR0lBAwwCgYIKwYBBQUHAwMwHQYDVR0OBBYEFBmpZdld1uf785rPu+JPaXtgjt31MA0GCSqGSIb3DQEBCwUAA4IBAQCEGU1OIVpcGnH29FCinf4C/lFBQ9nF7WMGokeyabuASgL/m76gw/MxoioEzXyjAIlPRMw0mapvR9R5kg6n3z/phu932JUMCAk2DBtyXK7VSq6n+iqOAmc3tpiJ5Ms8wz68o9VY6vonTPEEMb+botF1urq1c07KumTlqB4ywr1uaMnRu6AkNHhUqYMzyTfvrFJ0FbgAc9zWr9ciYBLLLnY96T/vOb5LTTu/o62WTMOYRtGL8P/7R0EIPLajPqwvnH8JmCKGwhi3VITQxrZfgtBCsw6V37FFliobw736Ui8OOTzDMfPP1g2+1MW+sxWknDQuH3SKy4BP2DTGmk2tsPVX</X509Certificate></X509Data></KeyInfo></Signature></r:issuer></r:license></msrel:RelData></KeyInfo></Signature></asmv1:assembly>
+<publisherIdentity name="CN=ANTOLAPTOP\Lenovo" issuerKeyHash="19a965d95dd6e7fbf39acfbbe24f697b608eddf5" /><Signature Id="StrongNameSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>Th27BMqiscXEL3CIJGYPeUmvajaxY1DJqqdGMqNxdr0=</DigestValue></Reference></SignedInfo><SignatureValue>OHPn33bDZkMAxWTmmOGf+fHoAnqLYdD7MYjc5XQGuIL2f7Rd6hiTLIOJOfD8ra6KBjBdf1GiUKPPsN3WsksHpWVcH71H6aF2Io5vgV6ee+ciCRAuHfISkf5aqEJxKsrqGkQIQsBB4e0XeuVBkHpGwYck7eVX4iSv227D3c18eit/CWAgym2+earx6aX6JFY1iGXBVHZ20GWEu5rFop4dfhrKbEWwvMZqG2A8CE0+sJkhgUjVQMa0PftWMmwou9CwN8vqmAPESMUmGlfuvUxxlGRWw1xixnTdwJcKvWsYZvX3qXzO4ltnk2VgyBTNuXSr6pd2b5AlqxXxM6gLLeydWg==</SignatureValue><KeyInfo Id="StrongNameKeyInfo"><KeyValue><RSAKeyValue><Modulus>yym/LEn72R4YtpOWUo8RyMhcseHsDQb9pXx+gcVoK+AjUIGnxHo3GgYcidXQIvTd+DdGwZIaJnLiGcusCOglyeKr83F67Qx/nGBqnoKk1mxGFlmmoqlejQHMtaA6QjqLy2hV66TwN8jCYpUQ43kyNR0e2zb50jYcQFeI9rQ7EofmjQ2aZauywfidP4KIXinCDJSSXHm62zKJ8vAcdCgP9BhsEO5ci15zYxY6dCisnnxC9ITXBWIKV/6ZTBCPnjmDKRd8FBKwEmbMSfl7zE80Qp123vUGIL/Mynj+I5nExqMJlbCD0clWsfxBmR0RvWimjmQJqVfEWmCRQcG44AW6UQ==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><msrel:RelData xmlns:msrel="http://schemas.microsoft.com/windows/rel/2005/reldata"><r:license xmlns:r="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:as="http://schemas.microsoft.com/windows/pki/2005/Authenticode"><r:grant><as:ManifestInformation Hash="bd7671a33246a7aac95063b1366aaf49790f662488702fc4c5b1a2ca04bb1d4e" Description="" Url=""><as:assemblyIdentity name="GoldenHospital.exe" version="1.0.0.13" publicKeyToken="8add5addc72dedf4" language="neutral" processorArchitecture="msil" type="win32" /></as:ManifestInformation><as:SignedBy /><as:AuthenticodePublisher><as:X509SubjectName>CN=ANTOLAPTOP\Lenovo</as:X509SubjectName></as:AuthenticodePublisher></r:grant><r:issuer><Signature Id="AuthenticodeSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>OfR4tLOfc9optypWXMBxsIIk3ovgQNHtavkGTDV+2Bk=</DigestValue></Reference></SignedInfo><SignatureValue>LM+xxBtPLP0okPmL97toVn4aDGNse1OzEW04Etu53XcmJ8RZ7O9Qq15ufGDViTh4DDmDsAP1oWA5t7BemaVtOeX6h2+ZGLVV0UZ8SHoH50gEkmW+OzI+zl+c8I+mdsvvOjTvEtxja2dZxLJpwF6GBdTufMqrln9xGeh8djRiNiyFSNQtWgPQ/0kQG+TWTaABfwioKrk94zVEtvsdVxOB732JpEFRJnWtwKt7IuLEjDbBtXnQE2DyAjVYHgUWSdAjBshZ+AIudLwXfZRZ3tEC3dvFEGWkOsKNlInTcquHmLtgCqNKD+yJsXUKvOCQAK8Dkw79h67acgrtLT7/WEBRYw==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>yym/LEn72R4YtpOWUo8RyMhcseHsDQb9pXx+gcVoK+AjUIGnxHo3GgYcidXQIvTd+DdGwZIaJnLiGcusCOglyeKr83F67Qx/nGBqnoKk1mxGFlmmoqlejQHMtaA6QjqLy2hV66TwN8jCYpUQ43kyNR0e2zb50jYcQFeI9rQ7EofmjQ2aZauywfidP4KIXinCDJSSXHm62zKJ8vAcdCgP9BhsEO5ci15zYxY6dCisnnxC9ITXBWIKV/6ZTBCPnjmDKRd8FBKwEmbMSfl7zE80Qp123vUGIL/Mynj+I5nExqMJlbCD0clWsfxBmR0RvWimjmQJqVfEWmCRQcG44AW6UQ==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIDCDCCAfCgAwIBAgIQRwjz70IJsY1Dfjq3jIxC6DANBgkqhkiG9w0BAQsFADAcMRowGAYDVQQDDBFBTlRPTEFQVE9QXExlbm92bzAeFw0yNjEwMTcxMDEyMTFaFw0zMTEwMTcxMDIyMTFaMBwxGjAYBgNVBAMMEUFOVE9MQVBUT1BcTGVub3ZvMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAyym/LEn72R4YtpOWUo8RyMhcseHsDQb9pXx+gcVoK+AjUIGnxHo3GgYcidXQIvTd+DdGwZIaJnLiGcusCOglyeKr83F67Qx/nGBqnoKk1mxGFlmmoqlejQHMtaA6QjqLy2hV66TwN8jCYpUQ43kyNR0e2zb50jYcQFeI9rQ7EofmjQ2aZauywfidP4KIXinCDJSSXHm62zKJ8vAcdCgP9BhsEO5ci15zYxY6dCisnnxC9ITXBWIKV/6ZTBCPnjmDKRd8FBKwEmbMSfl7zE80Qp123vUGIL/Mynj+I5nExqMJlbCD0clWsfxBmR0RvWimjmQJqVfEWmCRQcG44AW6UQIDAQABo0YwRDAOBgNVHQ8BAf8EBAMCB4AwEwYDVR0lBAwwCgYIKwYBBQUHAwMwHQYDVR0OBBYEFBmpZdld1uf785rPu+JPaXtgjt31MA0GCSqGSIb3DQEBCwUAA4IBAQCEGU1OIVpcGnH29FCinf4C/lFBQ9nF7WMGokeyabuASgL/m76gw/MxoioEzXyjAIlPRMw0mapvR9R5kg6n3z/phu932JUMCAk2DBtyXK7VSq6n+iqOAmc3tpiJ5Ms8wz68o9VY6vonTPEEMb+botF1urq1c07KumTlqB4ywr1uaMnRu6AkNHhUqYMzyTfvrFJ0FbgAc9zWr9ciYBLLLnY96T/vOb5LTTu/o62WTMOYRtGL8P/7R0EIPLajPqwvnH8JmCKGwhi3VITQxrZfgtBCsw6V37FFliobw736Ui8OOTzDMfPP1g2+1MW+sxWknDQuH3SKy4BP2DTGmk2tsPVX</X509Certificate></X509Data></KeyInfo></Signature></r:issuer></r:license></msrel:RelData></KeyInfo></Signature></asmv1:assembly>
