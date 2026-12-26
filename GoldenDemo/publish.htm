@@ -1,87 +1,96 @@
-<HTML>
-  <HEAD>
-    <TITLE>Golden Demo</TITLE>
-    <META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=utf-8" />
-    <STYLE TYPE="text/css">
-<!--
-BODY{margin-top:20px; margin-left:20px; margin-right:20px; color:#000000; font-family:Tahoma; background-color:white}
-A:link {font-weight:normal; color:#000066; text-decoration:none}
-A:visited {font-weight:normal; color:#000066; text-decoration:none}
-A:active {font-weight:normal; text-decoration:none}
-A:hover {font-weight:normal; color:#FF6600; text-decoration:none}
-P {margin-top:0px; margin-bottom:12px; color:#000000; font-family:Tahoma}
-PRE {border-right:#f0f0e0 1px solid; padding-right:5px; border-top:#f0f0e0 1px solid; margin-top:-5px; padding-left:5px; font-size:x-small; padding-bottom:5px; border-left:#f0f0e0 1px solid; padding-top:5px; border-bottom:#f0f0e0 1px solid; font-family:Courier New; background-color:#e5e5cc}
-TD {font-size:12px; color:#000000; font-family:Tahoma}
-H2 {border-top: #003366 1px solid; margin-top:25px; font-weight:bold; font-size:1.5em; margin-bottom:10px; margin-left:-15px; color:#003366}
-H3 {margin-top:10px; font-size: 1.1em; margin-bottom: 10px; margin-left: -15px; color: #000000}
-UL {margin-top:10px; margin-left:20px}
-OL {margin-top:10px; margin-left:20px}
-LI {margin-top:10px; color: #000000}
-FONT.value {font-weight:bold; color:darkblue}
-FONT.key {font-weight: bold; color: darkgreen}
-.divTag {border:1px; border-style:solid; background-color:#FFFFFF; text-decoration:none; height:auto; width:auto; background-color:#cecece}
-.BannerColumn {background-color:#000000}
-.Banner {border:0; padding:0; height:8px; margin-top:0px; color:#ffffff; filter:progid:DXImageTransform.Microsoft.Gradient(GradientType=1,StartColorStr='#1c5280',EndColorStr='#FFFFFF');}
-.BannerTextCompany {font:bold; font-size:18pt; color:#cecece; font-family:Tahoma; height:0px; margin-top:0; margin-left:8px; margin-bottom:0; padding:0px; white-space:nowrap; filter:progid:DXImageTransform.Microsoft.dropshadow(OffX=2,OffY=2,Color='black',Positive='true');}
-.BannerTextApplication {font:bold; font-size:18pt; font-family:Tahoma; height:0px; margin-top:0; margin-left:8px; margin-bottom:0; padding:0px; white-space:nowrap; filter:progid:DXImageTransform.Microsoft.dropshadow(OffX=2,OffY=2,Color='black',Positive='true');}
-.BannerText {font:bold; font-size:18pt; font-family:Tahoma; height:0px; margin-top:0; margin-left:8px; margin-bottom:0; padding:0px; filter:progid:DXImageTransform.Microsoft.dropshadow(OffX=2,OffY=2,Color='black',Positive='true');}
-.BannerSubhead {border:0; padding:0; height:16px; margin-top:0px; margin-left:10px; color:#ffffff; filter:progid:DXImageTransform.Microsoft.Gradient(GradientType=1,StartColorStr='#4B3E1A',EndColorStr='#FFFFFF');}
-.BannerSubheadText {font:bold; height:11px; font-size:11px; font-family:Tahoma; margin-top:1; margin-left:10; filter:progid:DXImageTransform.Microsoft.dropshadow(OffX=2,OffY=2,Color='black',Positive='true');}
-.FooterRule {border:0; padding:0; height:1px; margin:0px; color:#ffffff; filter:progid:DXImageTransform.Microsoft.Gradient(GradientType=1,StartColorStr='#4B3E1A',EndColorStr='#FFFFFF');}
-.FooterText {font-size:11px; font-weight:normal; text-decoration:none; font-family:Tahoma; margin-top:10; margin-left:0px; margin-bottom:2; padding:0px; color:#999999; white-space:nowrap}
-.FooterText A:link {font-weight:normal; color:#999999; text-decoration:underline}
-.FooterText A:visited {font-weight:normal; color:#999999; text-decoration:underline}
-.FooterText A:active {font-weight:normal; color:#999999; text-decoration:underline}
-.FooterText A:hover {font-weight:normal; color:#FF6600; text-decoration:underline}
-.ClickOnceInfoText {font-size:11px; font-weight:normal; text-decoration:none; font-family:Tahoma; margin-top:0; margin-right:2px; margin-bottom:0; padding:0px; color:#000000}
-.InstallTextStyle {font:bold; font-size:14pt; font-family:Tahoma; a:#FF0000; text-decoration:None}
-.DetailsStyle {margin-left:30px}
-.ItemStyle {margin-left:-15px; font-weight:bold}
-.StartColorStr {background-color:#4B3E1A}
-.JustThisApp A:link {font-weight:normal; color:#000066; text-decoration:underline}
-.JustThisApp A:visited {font-weight:normal; color:#000066; text-decoration:underline}
-.JustThisApp A:active {font-weight:normal; text-decoration:underline}
-.JustThisApp A:hover {font-weight:normal; color:#FF6600; text-decoration:underline}
--->
+<!DOCTYPE html>
+<!-- [GC] The install page of GoldenDemo (GitHub Pages, GoldenUpdatesCnt/GoldenDemo/publish.htm): the Install button counts one demo download, on Windows computers only.
+     Scope: written into every publish by PublishGolden (1.0.0.12 is filled there) | Skills: PublishGolden, GoldenDemo
+     Data: GET https://ver.golden-clinic.net/api/public/demo/install?v=visitor&s=visit&lang= ; the site's demo/download sends v, s, lang here
+     Rules: a phone / Mac sees "open it on a Windows computer" and is never counted; counting never delays or stops the install;
+            keep the word Install on the button (the site's steps name it); keep the BannerTextApplication / version cell for the scripts.
+     Related: GoldenWeb api PublicController.DemoInstall, SiteEventsService.DemoDownloadAsync, site/app/demo/page.tsx
+     Updated: 2026-12-26 - created -->
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Golden Demo</title>
+<style>
+body{margin:0;background:#f7f4ec;color:#1D395E;font-family:"Segoe UI",Tahoma,Arial,sans-serif;font-size:17px;line-height:1.7}
+main{max-width:640px;margin:32px auto;padding:0 16px}
+.card{background:#fff;border:1px solid #d9dfe8;border-radius:12px;padding:24px;margin-bottom:16px}
+h1{margin:0;font-size:28px}
+.en{display:block;direction:ltr;text-align:left;color:#517491;font-size:15px}
+.btn{display:block;text-align:center;background:#1D395E;color:#fff;text-decoration:none;font-size:22px;font-weight:bold;border-radius:10px;padding:14px;margin:20px 0 8px}
+.btn:hover,.btn:focus{background:#517491}
+.warn{border:2px solid #E4A025}
+.url{direction:ltr;text-align:center;font-weight:bold;overflow-wrap:anywhere;user-select:all}
+ol{padding-inline-start:24px;margin:8px 0}
+li{margin-bottom:10px}
+table{font-size:14px;color:#517491}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <h1 class="BannerTextApplication">Golden Demo</h1>
+    <span>النسخة التجريبية المجانية من Golden Clinic<span class="en">The free Golden Clinic demo</span></span>
+    <div id="pc">
+      <a class="btn" id="InstallButton" href="GoldenDemo.application">تثبيت · Install</a>
+      <span>لأجهزة Windows 10 و 11<span class="en">For Windows 10 and 11 PCs</span></span>
+    </div>
+    <table><tr><td>Version:</td><td dir="ltr">1.0.0.12</TD></tr><tr><td>Publisher:</td><td>Golden Clinic</td></tr></table>
+  </div>
 
-</STYLE>
+  <div class="card warn" id="phone" hidden>
+    <strong>النسخة التجريبية تعمل على حاسوب Windows فقط. افتح هذا الرابط من الحاسوب:</strong>
+    <span class="en">The demo works on a Windows PC only. Open this link on the PC:</span>
+    <p class="url">https://ver.golden-clinic.net/demo/</p>
+  </div>
 
-</HEAD>
-  <BODY>
-    <TABLE WIDTH="100%" CELLPADDING="0" CELLSPACING="2" BORDER="0">
-
-<!-- Begin Banner -->
-<TR><TD><TABLE CELLPADDING="2" CELLSPACING="0" BORDER="0" BGCOLOR="#cecece" WIDTH="100%"><TR><TD><TABLE BGCOLOR="#1c5280" WIDTH="100%" CELLPADDING="0" CELLSPACING="0" BORDER="0"><TR><TD CLASS="Banner" /></TR><TR><TD CLASS="Banner"><SPAN CLASS="BannerTextCompany">Golden Clinic</SPAN></TD></TR><TR><TD CLASS="Banner"><SPAN CLASS="BannerTextApplication">Golden Demo</SPAN></TD></TR><TR><TD CLASS="Banner" ALIGN="RIGHT" /></TR></TABLE></TD></TR></TABLE></TD></TR>
-<!-- End Banner -->
-
-
-<!-- Begin Dialog -->
-<TR><TD ALIGN="LEFT"><TABLE CELLPADDING="2" CELLSPACING="0" BORDER="0" WIDTH="540"><TR><TD WIDTH="496">
-
-<!-- Begin AppInfo -->
-<TABLE><TR><TD COLSPAN="3">&nbsp;</TD></TR><TR><TD><B>Name:</B></TD><TD WIDTH="5"><SPACER TYPE="block" WIDTH="10" /></TD><TD>Golden Demo</TD></TR><TR><TD COLSPAN="3">&nbsp;</TD></TR><TR><TD><B>Version:</B></TD><TD WIDTH="5"><SPACER TYPE="block" WIDTH="10" /></TD><TD>1.0.0.12</TD></TR><TR><TD COLSPAN="3">&nbsp;</TD></TR><TR><TD><B>Publisher:</B></TD><TD WIDTH="5"><SPACER TYPE="block" WIDTH="10" /></TD><TD>Golden Clinic</TD></TR><tr><td colspan="3">&nbsp;</td></tr></TABLE>
-<!-- End AppInfo -->
-
-
-</TD></TR></TABLE>
-<!-- Begin Buttons -->
-<TR><TD ALIGN="LEFT"><TABLE CELLPADDING="2" CELLSPACING="0" BORDER="0" WIDTH="540" STYLE="cursor:hand" ONCLICK="window.navigate(InstallButton.href)"><TR><TD ALIGN="LEFT"><TABLE CELLPADDING="1" BGCOLOR="#333333" CELLSPACING="0" BORDER="0"><TR><TD><TABLE CELLPADDING="1" BGCOLOR="#cecece" CELLSPACING="0" BORDER="0"><TR><TD><TABLE CELLPADDING="1" BGCOLOR="#efefef" CELLSPACING="0" BORDER="0"><TR><TD WIDTH="20"><SPACER TYPE="block" WIDTH="20" HEIGHT="1" /></TD><TD><A ID="InstallButton" HREF="GoldenDemo.application">Install</A></TD><TD width="20"><SPACER TYPE="block" WIDTH="20" HEIGHT="1" /></TD></TR></TABLE></TD></TR></TABLE></TD></TR></TABLE></TD><TD WIDTH="15%" ALIGN="right" /></TR></TABLE></TD></TR>
-<!-- End Buttons -->
-</TD></TR>
-<!-- End Dialog -->
-
-
-
-<!-- Spacer Row -->
-<TR><TD>&nbsp;</TD></TR>
-
-<TR><TD>
-<!-- Begin Footer -->
-<TABLE WIDTH="100%" CELLPADDING="0" CELLSPACING="0" BORDER="0" BGCOLOR="#ffffff"><TR><TD HEIGHT="5"><SPACER TYPE="block" HEIGHT="5" /></TD></TR><TR><TD CLASS="FooterText" ALIGN="center"><A HREF="https://go.microsoft.com/fwlink/?LinkId=154571">ClickOnce and .NET Framework Resources</A>
-</TD></TR><TR><TD HEIGHT="5"><SPACER TYPE="block" HEIGHT="5" /></TD></TR><TR><TD HEIGHT="1" bgcolor="#cecece"><SPACER TYPE="block" HEIGHT="1" /></TD></TR></TABLE>
-<!-- End Footer -->
-</TD></TR>
-
-</TABLE>
-  </BODY>
-</HTML>
+  <div class="card" id="steps">
+    <strong>بعد الضغط على Install<span class="en">After you press Install</span></strong>
+    <ol>
+      <li>افتح الملف الذي نزل (GoldenDemo.application) بالنقر المزدوج عليه.<span class="en">Double-click the downloaded file (GoldenDemo.application).</span></li>
+      <li>إن ظهرت نافذة «Windows protected your PC» فاضغط «More info» ثم «Run anyway».<span class="en">If «Windows protected your PC» appears, click «More info», then «Run anyway».</span></li>
+      <li>اختر اختصاصك واضغط «ابدأ التجربة».<span class="en">Pick your specialty and press «Start the demo».</span></li>
+    </ol>
+  </div>
+</main>
+<script>
+(function () {
+  var isPc = /Windows NT/i.test(navigator.userAgent);
+  if (!isPc) {
+    document.getElementById('pc').hidden = true;
+    document.getElementById('steps').hidden = true;
+    document.getElementById('phone').hidden = false;
+    return;
+  }
+  function newId() {
+    var a = new Uint8Array(16), t = '';
+    crypto.getRandomValues(a);
+    for (var i = 0; i < a.length; i++) t += ('0' + a[i].toString(16)).slice(-2);
+    return t;
+  }
+  // the site's own visitor id when the visitor came from the site, else an id kept in this browser
+  function id(given, store, name) {
+    var v = given;
+    try { v = v || store.getItem(name); } catch (e) { }
+    v = v || newId();
+    try { store.setItem(name, v); } catch (e) { }
+    return v;
+  }
+  var counted = false;
+  document.getElementById('InstallButton').addEventListener('click', function () {
+    if (counted) return;
+    counted = true;
+    try {
+      var q = new URLSearchParams(location.search), local = null, session = null;
+      try { local = localStorage; session = sessionStorage; } catch (e) { }
+      var u = 'https://ver.golden-clinic.net/api/public/demo/install?v=' + encodeURIComponent(id(q.get('v'), local, 'gw-vid')) +
+              '&s=' + encodeURIComponent(id(q.get('s'), session, 'gw-sid')) + '&lang=' + encodeURIComponent(q.get('lang') || 'ar');
+      fetch(u, { mode: 'no-cors', keepalive: true, cache: 'no-store', credentials: 'omit' }).catch(function () { });
+    } catch (e) { }
+  });
+})();
+</script>
+</body>
+</html>
